@@ -106,7 +106,7 @@
 
 <header>
   <h1>How to Become an Emcee for Collegiate Sports</h1>
-  <h3>An Instruction Challenge for [Course Code]</h3>
+  <h3>An Instruction Challenge for RSJ108 </h3>
 </header>
 
 <main>
@@ -115,7 +115,7 @@
   <div class="meta">
     <div><strong>Time:</strong> <span>A few weeks to one full season</span></div>
     <div><strong>Helpfulness rating:</strong> <span>100%</span></div>
-    <div><strong>By:</strong> <span>[Your Name]</span></div>
+    <div><strong>By:</strong> <span>Paige Clements</span></div>
   </div>
 
   <p>Do you love the roar of the crowd and want to be the voice that gets it going? Emcees (also called public address announcers or game-day hosts) keep fans informed and fired up at college games, from basketball and volleyball to soccer and football. Below are 5 steps to help you land the microphone.</p>
@@ -148,9 +148,13 @@
 
     <li>
       <h3>Master names, stats and your script.</h3>
-      <p>Mispronouncing a player's name is the quickest way to lose the crowd. Get the roster early, write out phonetic spellings, and ask coaches or athletes directly when you aren't sure. Prepare a clean script with starting lineups, sponsor reads, announcements and fun facts, and keep a stat sheet within reach so you can add context quickly.</p>
+      <p>Mispronouncing a player's name is the quickest way to lose the crowd. Get the roster early, write out phonetic spellings, and ask coaches or athletes directly when you aren't sure. Practice using a script featuring a starting lineups, sponsor reads, announcements and fun facts, and keep a stat sheet within reach to add additional context.</p>
       <figure>
-        <div class="img-slot" role="img" aria-label="Placeholder for an image of a game-day script and roster">[Add image: script and roster notes]</div>
+        <div class="img-slot" role="img" aria-label="Emcees at the Univeristy of Nevada, Reno">
+</div>
+<img width="1080" height="1245" alt="1000014544" src="https://github.com/user-attachments/assets/33f66af9-1e62-40f3-919c-ba8d3aa4b83f" />
+
+
         <figcaption>Example of a prepared roster with phonetic notes.</figcaption>
       </figure>
     </li>
@@ -187,4 +191,4 @@
 </main>
 
 </body>
-</html>## ## ### 
+</html>
