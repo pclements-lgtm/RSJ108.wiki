@@ -136,8 +136,9 @@
       <h3>Learn the job and the sport.</h3>
       <p>An emcee does more than read names. You'll announce starting lineups, scoring plays, penalties and substitutions, read sponsor messages, promote upcoming games, and keep the energy up during timeouts and halftime. Study the rules and flow of each sport you want to cover, and attend games to listen to how professional and college announcers pace themselves. Take notes on what makes the good ones sound natural, clear and fun.</p>
       <figure>
-        <div class="img-slot" role="img" aria-label="Placeholder for an image of a college sports announcer at a press table">[Add image: announcer at a game-day table]</div>
-        <figcaption>Example of an announcer working a game.</figcaption>
+<img width="1080" height="1245" alt="1000014544" src="https://github.com/user-attachments/assets/33f66af9-1e62-40f3-919c-ba8d3aa4b83f" />
+        <div class="img-slot" role="img" aria-label=Emcees at the University of Nevada, Reno></div>
+        <figcaption>Example of announcers working a game.</figcaption>
       </figure>
     </li>
 
@@ -152,10 +153,7 @@
       <figure>
         <div class="img-slot" role="img" aria-label="Emcees at the Univeristy of Nevada, Reno">
 </div>
-<img width="1080" height="1245" alt="1000014544" src="https://github.com/user-attachments/assets/33f66af9-1e62-40f3-919c-ba8d3aa4b83f" />
 
-
-        <figcaption>Example of a prepared roster with phonetic notes.</figcaption>
       </figure>
     </li>
 
@@ -168,8 +166,9 @@
       <h3>Contact athletics and audition.</h3>
       <p>Reach out to your school's athletic department, sports information director (SID) or game operations staff. Send a short, polite email with your demo reel and a one-page résumé, and ask about open announcer or host positions. Be ready to audition, take feedback well and show up early on game day. Once you land a spot, keep improving by asking staff and fans for honest feedback.</p>
       <div class="video-slot" style="margin-top:1rem">
-        <!-- Replace this div's content with a YouTube embed, e.g.:
-        <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Sports announcer tips" allowfullscreen></iframe> -->
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/FG1saOALNxE?si=jnM_EFIxA5AEdpwU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID" title=
+Top Tips to Become a Standout Emcee! | My Top Hosting/MC Tips allowfullscreen></iframe> -->
         [Add video: sports announcing tips]
       </div>
     </li>
